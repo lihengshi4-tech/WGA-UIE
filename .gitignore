@@ -1,0 +1,46 @@
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Credentials and machine-local configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Data, checkpoints, logs, and temporary outputs
+data/
+datasets/
+UnderWaterDataset/
+UIEB/
+UIEB_*/
+LSUI/
+LSUI_*/
+runs/
+logs/
+results/
+outputs/
+checkpoints/
+weights/
+*.log
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.pkl
+*.npz
+*.npy
+*.zip
+*.tar
+*.tar.gz
+*.tmp
